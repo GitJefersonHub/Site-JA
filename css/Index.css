@@ -42,21 +42,6 @@ body.tema-escuro .weather-info {
     color: white;
 }
 
-/* Containers específicos */
-.container-trabalhando { background-color: green; }
-.container-tecnologia { background-color: transparent; }
-.container-tecnologias-exploradas { background-color: white; color: #007BFF; }
-.container-atualizando { background-color: green; color: yellow; }
-.container-serigrafia { background-color: transparent; }
-.container-habilidades { background-color: green; color: yellow; }
-.container-casoseja { background-color: transparent; }
-.container-gestores { background-color: #363636; }
-.container-doações { background-color: #008080; }
-.container-formulario { background-color: white; }
-.form-container-formulario { background-color: #f9f9f9; }
-.form-field input,
-.form-field textarea { border: 1px solid #ccc; }
-
 /* ============================ RODAPÉ ============================ */
 footer {
     background-color: blue;

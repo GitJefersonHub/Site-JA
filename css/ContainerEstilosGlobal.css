@@ -1,0 +1,32 @@
+/* ============================ CONTAINERS ============================ */
+.container-descriçãorifa {
+  width: 95%;
+  margin: 1% auto;
+  padding: 1%;
+  border-radius: 1vw;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.container-descriçãorifa dt {
+  font-weight: bold;
+  margin-top: 1vw;
+}
+
+.container-descriçãorifa dd {
+  hyphens: auto;
+  margin-left: 1vw;
+  margin-bottom: 1vw;
+  text-align: justify;
+  line-height: 1.5;
+  text-indent: 2em;
+}
+
+/* Estilos para Containers */
+.container-requisitos {
+  hyphens: auto;
+  width: 95%;
+  margin: 1% auto;
+  padding: 1%;
+  border-radius: 1vw;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}

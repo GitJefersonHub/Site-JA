@@ -1,0 +1,18 @@
+/* Containers específicos */
+.container-trabalhando { background-color: green; }
+.container-tecnologia { background-color: transparent; }
+.container-tecnologias-exploradas { background-color: white; color: #007BFF; }
+.container-atualizando { background-color: green; color: yellow; }
+.container-serigrafia { background-color: transparent; }
+.container-habilidades { background-color: green; color: yellow; }
+.container-casoseja { background-color: transparent; }
+.container-gestores { background-color: #363636; }
+.container-doações { background-color: #008080; }
+.container-descriçãorifa {background-color: #1e1e1e; color: yellow;}
+.container-descriçãorifa dt {color: yellow;}
+.container-descriçãorifa dd {color: #e0e0e0;}
+.container-requisitos {background-color: #1e1e1e; color: #f5f5f5;}
+.container-formulario { background-color: white; }
+.form-container-formulario { background-color: #f9f9f9; }
+.form-field input,
+.form-field textarea { border: 1px solid #ccc; }

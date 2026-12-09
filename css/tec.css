@@ -56,33 +56,6 @@ nav ul li a.disabled {
   color: grey;
 }
 
-/* ============================ CONTAINERS ============================ */
-.container-descriçãorifa {
-  width: 95%;
-  margin: 1% auto;
-  padding: 1%;
-  background-color: #1e1e1e;
-  border-radius: 1vw;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-  color: #f5f5f5;
-}
-
-.container-descriçãorifa dt {
-  font-weight: bold;
-  margin-top: 1vw;
-  color: #ffd700;
-}
-
-.container-descriçãorifa dd {
-  hyphens: auto;
-  margin-left: 1vw;
-  margin-bottom: 1vw;
-  text-align: justify;
-  line-height: 1.5;
-  color: #e0e0e0;
-  text-indent: 2em;
-}
-
 /* ============================ RODAPÉ ============================ */
 footer {
   text-align: center;
