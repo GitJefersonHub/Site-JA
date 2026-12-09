@@ -11,6 +11,11 @@
 }
 
 /* ============================ BOTÕES ============================ */
+.btn-localDispositivo {
+  background-color: green;
+  color: white;
+}
+
 .btn-tecnologia,
 .btn-serigrafia,
 .btn1,
@@ -57,71 +62,88 @@
 
 /* Estilos para BOTÕES */
 .btn-localMetropoles {
-  background-color: #F5FFFA; /* Cor de fundo do botão */
+  background-color: #F5FFFA;
+  /* Cor de fundo do botão */
 }
 
 .btn-vidéo {
-  background-color: #F5FFFA; /* Cor de fundo do botão */
+  background-color: #F5FFFA;
+  /* Cor de fundo do botão */
 }
 
 .btn-convenção {
-  background-color: #F5FFFA; /* Cor de fundo do botão */
+  background-color: #F5FFFA;
+  /* Cor de fundo do botão */
 }
 
 .btn-portaria {
-  background-color: #F5FFFA; /* Cor de fundo do botão */
+  background-color: #F5FFFA;
+  /* Cor de fundo do botão */
 }
 
 .btn-pro {
-  background-color: #F5FFFA; /* Cor de fundo do botão */
+  background-color: #F5FFFA;
+  /* Cor de fundo do botão */
 }
 
 .btn-A {
-  background-color: #F5FFFA; /* Cor de fundo do botão */
+  background-color: #F5FFFA;
+  /* Cor de fundo do botão */
 }
 
 .btn-B {
-  background-color: #F0FFF0; /* Cor de fundo do botão */
+  background-color: #F0FFF0;
+  /* Cor de fundo do botão */
 }
 
 .btn-C {
-  background-color: #E0FFFF; /* Cor de fundo do botão */
+  background-color: #E0FFFF;
+  /* Cor de fundo do botão */
 }
 
 .btn-D {
-  background-color: #E6E6FA; /* Cor de fundo do botão */
+  background-color: #E6E6FA;
+  /* Cor de fundo do botão */
 }
 
 .btn-H {
-  background-color: #FFE4E1; /* Cor de fundo do botão */
+  background-color: #FFE4E1;
+  /* Cor de fundo do botão */
 }
 
 .btn-J {
-  background-color: #FAFAD2; /* Cor de fundo do botão */
+  background-color: #FAFAD2;
+  /* Cor de fundo do botão */
 }
 
 .btn-L {
-  background-color: #FAF0E6; /* Cor de fundo do botão */
+  background-color: #FAF0E6;
+  /* Cor de fundo do botão */
 }
 
 .btn-M {
-  background-color: #F5F5F5; /* Cor de fundo do botão */
+  background-color: #F5F5F5;
+  /* Cor de fundo do botão */
 }
 
 .btn-N {
-  background-color: #FFC0CB; /* Cor de fundo do botão */
+  background-color: #FFC0CB;
+  /* Cor de fundo do botão */
 }
 
 .btn-R {
-  background-color: #FFB6C1; /* Cor de fundo do botão */
+  background-color: #FFB6C1;
+  /* Cor de fundo do botão */
 }
 
 .btn-T {
-  background-color: #DDA0DD; /* Cor de fundo do botão */
+  background-color: #DDA0DD;
+  /* Cor de fundo do botão */
 }
 
 .btn-P {
-  background-color: #F5DEB3; /* Cor de fundo do botão */ 
+  background-color: #F5DEB3;
+  /* Cor de fundo do botão */
 }
 
 .btn-localMetropoles,
@@ -141,7 +163,8 @@
 .btn-R,
 .btn-T,
 .btn-P {
-  color: #28A745; /* Cor do texto */
+  color: #28A745;
+  /* Cor do texto */
 }
 
 .btn-enviar {

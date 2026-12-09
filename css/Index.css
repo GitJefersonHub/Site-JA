@@ -24,24 +24,6 @@ nav ul li a.disabled {
     color: grey;
 }
 
-/* 🌤️ Tema Claro */
-.weather-info {
-    color: white;
-    background: radial-gradient(circle at top left, #070320, #192f6b, #0e42b3, #f5d76e, #a0a0a0);
-    background-size: 300% 300%;
-}
-
-/* 🌙 Tema Escuro */
-body.tema-escuro .weather-info {
-    background: radial-gradient(circle at bottom right, #000000, #1a1a2e, #16213e, #0f3460, #53354a);
-    color: #e0e0e0;
-}
-
-.btn-localDispositivo {
-    background-color: #45a049;
-    color: white;
-}
-
 /* ============================ RODAPÉ ============================ */
 footer {
     background-color: blue;
