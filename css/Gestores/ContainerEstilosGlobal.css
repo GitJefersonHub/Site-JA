@@ -111,15 +111,7 @@
   width: 48%;
 }
 
-/* Estilo da imagem */
-img {
-  width: 100%;
-  border-radius: 10px;
-  display: block;
-}
-
 /* Estilo de imagens Gestores*/
-.container-qrcodecx,
 .containerimgSFV,
 .containerimgSamuray,
 .containerimgMetropoles,
@@ -129,7 +121,10 @@ img {
   width: clamp(8rem, 20vw, 30rem);
   margin: 1% auto;
 }
-
+.container-qrcodecx { 
+  padding: 0px;
+ }
+ 
 /*Containers Tec*/
 .container-descriçãorifa {
   width: 95%;

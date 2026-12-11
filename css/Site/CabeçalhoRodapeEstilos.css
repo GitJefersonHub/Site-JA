@@ -1,11 +1,4 @@
-/* ESTILOS GERAIS */
-body {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-/* CABEÇALHO (NAV) */
+/* CABEÇALHO RODAPÉ*/
 nav {
     width: 100%;
     text-align: center;

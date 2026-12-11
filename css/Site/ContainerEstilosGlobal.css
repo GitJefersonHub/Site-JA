@@ -1,0 +1,166 @@
+/* ============================ CONTAINERS ============================ */
+/* Containers index*/
+.containerimgJA {
+  align-items: flex-start;
+  margin: 1%;
+}
+
+.containerimgJA img {
+  width: clamp(120px, 35%, 300px);
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* 🌤️ Tema Claro (padrão) */
+.container-weather {
+  width: 100%;
+  margin: 1% auto;
+}
+
+.weather-info {
+  hyphens: auto;
+  text-align: justify;
+  border-radius: 10px;
+  font-size: 3.8vw;
+  animation: skyPulse 12s ease infinite;
+  padding: 4px;
+}
+
+/* Animação compartilhada */
+@keyframes skyPulse {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.container-weather,
+.container-trabalhando,
+.container-tecnologia,
+.container-tecnologias-exploradas,
+.container-atualizando,
+.container-serigrafia,
+.container-habilidades,
+.container-casoseja,
+.container-doações,
+.container-gestores,
+.container-reservado {
+  margin: 1% auto;
+  border-radius: 10px;
+  padding: 4px;
+  hyphens: auto;
+  text-align: justify;
+}
+
+/* Imagens gestores */
+.container-gestores section {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2%;
+  flex-wrap: wrap;
+}
+
+/* Formulário */
+.container-formulario {
+  border-radius: 10px;
+  margin: 10px auto;
+  padding: 5px;
+  overflow-x: auto;
+}
+
+.form-container {
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.form-field {
+  margin-bottom: 20px;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-field input,
+.form-field textarea {
+  font-family: 'Arial', sans-serif;
+  width: 100%;
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid;
+}
+
+/* Containers individuais de imagem */
+.containerimgSFV {
+  width: 48%;
+}
+
+.containerimgSamuray {
+  width: 48%;
+}
+
+/* Estilo da imagem */
+img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+/* Estilo de imagens Gestores*/
+.containerimgSFV,
+.containerimgSamuray,
+.containerimgMetropoles,
+.containerimgPD,
+.containerimgsite,
+.containerimgqrcoderondas {
+  width: clamp(8rem, 20vw, 30rem);
+  margin: 1% auto;
+}
+.container-qrcodecx { 
+  padding: 0px;
+ }
+ 
+/*Containers Tec*/
+.container-descriçãorifa {
+  width: 95%;
+  margin: 1% auto;
+  padding: 1%;
+  border-radius: 1vw;
+  box-shadow: 0 4px 8px rgba(247, 244, 244, 0.514);
+}
+
+.container-descriçãorifa dt {
+  font-weight: bold;
+  margin-top: 1vw;
+}
+
+.container-descriçãorifa dd {
+  hyphens: auto;
+  margin-left: 1vw;
+  margin-bottom: 1vw;
+  text-align: justify;
+  line-height: 1.5;
+  text-indent: 2em;
+}
+
+/* Container Ser */
+.container-requisitos {
+  hyphens: auto;
+  width: 95%;
+  margin: 1% auto;
+  padding: 1%;
+  border-radius: 1vw;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}

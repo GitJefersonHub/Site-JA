@@ -1,0 +1,12 @@
+body {
+    background-color: rgb(58, 44, 44);
+}
+
+
+/* QRCode cx */
+img {
+  display: block;
+  width: 60%;
+  margin: 0 auto;
+  border-radius: 10%;
+}

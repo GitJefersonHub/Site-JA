@@ -1,0 +1,8 @@
+/* ============================ ESTILOS GERAIS ============================ */
+body {
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 2%;
+}
