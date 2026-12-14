@@ -1,82 +1,53 @@
 /* Estilos para o BODY */
-body {
-  background: #9ba89b;
+body.Metr {
+  background-color: #4F4F4F;
 }
 
-
-/* Estilos para o menu de navegação */
+/* Menu de navegação */
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-
   gap: clamp(5px, 1vw, 40px);
-
-  padding:
-    clamp(8px, 1vw, 30px) clamp(10px, 3vw, 80px);
-
+  padding: clamp(8px, 1vw, 30px) clamp(10px, 3vw, 80px);
   width: 95%;
   max-width: 2800px;
-
   margin: clamp(3px, 1vw, 30px) auto;
-
   background: linear-gradient(135deg, #113e83, #3186db);
-
   border-radius: clamp(8px, 1vw, 25px);
-
-  box-shadow:
-    0 clamp(2px, 0.2vw, 4px) clamp(8px, 1vw, 15px) rgba(0, 0, 0, .2);
+  box-shadow: 0 clamp(2px, 0.2vw, 4px) clamp(8px, 1vw, 15px) rgba(0, 0, 0, .2);
 }
 
 .logo a {
   text-decoration: none;
   color: white;
-
   font-size: clamp(1rem, 2vw, 3rem);
-
   font-weight: bold;
-
   letter-spacing: clamp(0.5px, 0.1vw, 2px);
-
-  transition:
-    color .3s ease,
-    text-shadow .3s ease;
+  transition: color .3s ease, text-shadow .3s ease;
 }
 
 .menu {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-
   list-style: none;
-
   gap: clamp(4px, .8vw, 20px);
-
   margin: 0;
   padding: 0;
 }
-
 .btn-menu,
 .btn-met {
   display: inline-block;
-
   padding: clamp(.2rem, 2vw, 1rem);
-
   text-decoration: none;
-
   color: white;
-
   font-size: clamp(1rem, 2vw, 3rem);
-
   font-weight: 600;
-
   border-radius: 999px;
-
   background: green;
-
   white-space: nowrap;
-
   transition:
     background-color .3s ease,
     color .3s ease,
@@ -93,15 +64,11 @@ body {
 .btn-menu::before,
 .btn-met::before {
   content: "";
-
   position: absolute;
-
   top: 0;
   left: -120%;
-
   width: 60%;
   height: 100%;
-
   background: linear-gradient(90deg,
       transparent,
       rgba(255, 255, 255, .35),
@@ -113,6 +80,26 @@ body {
 .btn-menu:hover::before,
 .btn-met:hover::before {
   left: 120%;
+}
+
+
+
+
+
+
+
+
+
+
+/* Estilos para IMAGENS Metropoles */
+.Metr {
+  background-image: url('');
+
+  .Metr {
+    width: 48%;
+    height: 48%;
+    padding-left: 26%;
+  }
 }
 
 /* ============================ RODAPÉ ============================ */

@@ -54,10 +54,6 @@ h5 {
     margin: 1%;
 }
 
-li, ul, ol, dl {
-    font-size: clamp(0.9rem, 3vw, 4rem);
-    margin-left: 1%;
-}
 .p8 {
     text-align: justify;
     font-size: clamp(0.9rem, 3vw, 4rem);

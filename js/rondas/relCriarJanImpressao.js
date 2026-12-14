@@ -107,7 +107,7 @@ function criarJanelaImpressao(tipo, listaPonto, listaResumo) {
     <html lang="pt-BR">
       <head>
         <meta charset="UTF-8">
-        <link rel="stylesheet" href="css/relatorios.css">
+        <link rel="stylesheet" href="css/Gestores/relatorios.css">
       </head>
       <body>${content}</body>
     </html>
