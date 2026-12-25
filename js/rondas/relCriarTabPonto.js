@@ -1,3 +1,5 @@
+
+//Referente a tabela da página web
 // Função para criar tabela de registros
 function criarTabelaPonto() {
   const container = document.getElementById('tabelaPonto');
@@ -62,7 +64,7 @@ function criarTabelaPonto() {
       const linhaRegistro = document.createElement('tr');
       linhaRegistro.innerHTML = `
         <td>${data}</td>
-        <td>${hora}</td>
+        <th>${hora}</th>
         <td>${item.registro || 'Não informado'}</td>
         <td>${item.obs || 'Sem observação'}</td>
         <td>${localizacaoHtml}</td>

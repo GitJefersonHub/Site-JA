@@ -28,6 +28,7 @@ h2 {
   width: 100%;
 }
 
+/*Tabelas referente aos itens inseridos*/
 table {
   background-color: #F0F8FF;
   width: 100%;
@@ -36,15 +37,18 @@ table {
   word-break: break-word;
 }
 
+/*Tabelas referente aos titulos*/
 thead {
-  background-color: #00FFFF;
+  background-color: #ddeefc;
 }
-/*titulos*/
+
+/* Linhas dos titulos*/
 th {
   border: 1px solid #ADD8E6;
   text-align: center;
   font-size: clamp(0.36rem, 2vw, 2.5rem);
 }
+
 /*Linhas de input na tabela*/
 td {
   border: 1px solid #ADD8E6;
@@ -112,7 +116,7 @@ button:last-child:hover {
   }
 
   th {
-    background-color: #B0E0E6 !important;
+    background-color: #ddeefc !important;
     color: #333 !important;
   }
 /*fontes impressao*/

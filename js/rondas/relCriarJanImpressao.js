@@ -1,3 +1,4 @@
+//Referente a impressão do PDF
 function criarJanelaImpressao(tipo, listaPonto, listaResumo) {
   let content = `
     <h2>📋 Registros de ${tipo}  "${obterMesAnoAtual()}".</h2>
@@ -45,7 +46,7 @@ function criarJanelaImpressao(tipo, listaPonto, listaResumo) {
     content += `
       <tr>
         <td>${data}</td>
-        <td>${hora}</td>
+        <th>${hora}</th>
         <td>${item.registro || 'Não informado'}</td>
         <td>${item.obs || 'Sem observação'}</td>
         <td>${localizacaoHtml}</td>
