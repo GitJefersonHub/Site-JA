@@ -1,4 +1,3 @@
-
 //Referente a tabela da página web
 // Função para criar tabela de registros
 function criarTabelaPonto() {
